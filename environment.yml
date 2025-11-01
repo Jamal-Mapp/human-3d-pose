@@ -1,0 +1,14 @@
+name: human_3d
+channels:
+  - pytorch
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - numpy>=1.25.0
+  - matplotlib>=3.7.0
+  - tqdm>=4.66.0
+  - pip:
+      - torch>=2.1.0
+      - torchvision>=0.16.0

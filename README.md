@@ -42,14 +42,26 @@ Train the model:
 python human_3d_pose.py
 ```
 
-This will train the TinyRegressor model on the synthetic dataset and save a checkpoint at:
-```bash
-models/tiny_regressor_demo.pth
-```
+This will train the TinyRegressor model on the synthetic dataset and save a checkpoint as `tiny_regressor_demo.pth` in the working directory.
 
 ## Roadmap / Next Steps
 - Replace synthetic dataset with real human 3D datasets (e.g., Human3.6M, CMU Panoptic)  
 - Extend to temporal/4D reconstruction for video sequences  
 - Integrate multi-view input and learned depth models  
 - Optimize model for mobile / Apple Silicon deployment  
-- Explore hybrid approaches combining classical geometry + deep learning for improved reconstruction  
+- Explore hybrid approaches combining classical geometry + deep learning for improved reconstruction
+
+---
+
+## Status and Repository Contents
+
+This is a **prototype** trained and evaluated on a synthetic dataset only. The repository contains no quantitative results, and no claims about accuracy on real human data are made.
+
+| File | Description |
+|------|-------------|
+| `human_3d_pose.py` | Prototype training and visualization script. |
+| `requirements.txt`, `environment.yml` | Dependencies (minimum versions only). |
+| `CITATION.cff` | Citation metadata. |
+| `LICENSE` | MIT License. |
+
+The empty placeholder files `notebooks/note` and `results /note` (the latter in a folder whose name ended with a space) were removed.
